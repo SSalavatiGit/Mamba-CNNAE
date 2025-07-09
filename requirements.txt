@@ -1,0 +1,10 @@
+numpy
+matplotlib
+seaborn
+scikit-learn
+scipy
+torch
+torchvision
+mamba-ssm
+causal-conv1d>=1.1.0
+tqdm

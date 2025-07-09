@@ -62,6 +62,7 @@ X_test, y_test = X_test.to(device), y_test.to(device)
 name = V.name
 saved_data = {}
 test_losses = []
+early_stopping_counter = 0
 
 num_epochs = V.num_epochs
 batch_size, length, dim = V.batch_size, V.length, V.dim

@@ -1,4 +1,5 @@
 # shared paths / hyperparams
+# (still on colab paths for now)
 
 # data
 file_path_data_fine = '/content/drive/MyDrive/J/CNN_TEO/CNNAE/LS_alpha0.npz'
